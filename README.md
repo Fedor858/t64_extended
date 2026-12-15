@@ -1,12 +1,7 @@
 # FLint 2 — Tomato64 Extended (GL.iNet GL-MT6000 / Flint 2)
 
 Публичная сборка Tomato64 с веб-панелью **FLint 2** для роутера **GL.iNet GL-MT6000 (Flint 2)**.
-Интерфейс на русском, адаптирован под телефон и десктоп; классический интерфейс Tomato доступен по `?classic=1`.
-
-В образах нет персональных данных, паролей, ключей и чужих настроек: всё создаётся пользователем на своём устройстве и хранится в nvram.
-
 ## Возможности
-
 - **Обзор и мониторинг:** WAN, туннели, трафик, CPU/RAM/флеш, conntrack, uptime, kill switch, IPv6.
 - **VPN-клиенты:** WireGuard, AmneziaWG 3.1, L2TP/IPsec; импорт `.conf` в мастере подключения, несколько серверов L2TP с автопереключением.
 - **VPN-сервер:** WireGuard, пиры, конфиги/QR, доступ клиентов к LAN и DNS, сплит для WG.
@@ -15,14 +10,6 @@
 - **Запрет (Zapret):** nfqws2 + nftables, стратегии HTTP/HTTPS/QUIC, списки доменов, сканер и диагностика; в BGP-режиме обрабатывает только BGP-префиксы.
 - **Клиенты и диагностика:** имена/трафик клиентов, LAN/Wi-Fi, фиксация IP, проверка связи и DNS, железо, температуры, журналы.
 - **Сеть и безопасность:** LAN/DHCP, статические маршруты, VLAN, Multi-WAN, firewall, проброс портов, UPnP, DMZ, ACL, Adblock, QoS, USB/NAS, Samba только для USB-шары, HTTPS, вход `/flint/login.html`, SSH только по ключу.
-
-Подробное описание: [FLINT2-OVERVIEW.md](FLINT2-OVERVIEW.md) · краткая версия: [FLINT2-BRIEF.md](FLINT2-BRIEF.md).
-
-## Скринкаст
-
-[flint2-screencast.mp4](screencast/flint2-screencast.mp4) — 1920×1080, 60 fps, 73 секунды.
-Главы и заметки: [screencast/README.md](screencast/README.md).
-
 ## Образы прошивки
 
 Образы выложены в разделе **[Releases](../../releases/tag/v2026.12.15)**:
