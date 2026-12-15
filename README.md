@@ -1,5 +1,4 @@
-# FLint 2 — Tomato64 Extended (GL.iNet GL-MT6000 / Flint 2)
-
+# FLint 2 — Tomato64 Extended GL.iNet GL-MT6000 
 Публичная сборка Tomato64 с веб-панелью **FLint 2** для роутера **GL.iNet GL-MT6000 (Flint 2)**.
 ## Возможности
 - **Обзор и мониторинг:** WAN, туннели, трафик, CPU/RAM/флеш, conntrack, uptime, kill switch, IPv6.
