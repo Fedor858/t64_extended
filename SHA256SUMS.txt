@@ -1,0 +1,4 @@
+dc6eccadd43f42a664b835ebfd55bf734ec5bd034e27f0409a4d1e404cb519ca  gl-mt6000-update-slim.tzst
+8bddc46d28718f390d528af0a07e42cee4cc114b5a9b7104911c8f0b22427a77  rootfs-squashfs.bin
+442e2e9f77fe7fb77406158469d40cf84f9605046d00eb50783acdee149d88d8  tomato64-gl-mt6000-sysupgrade-slim.bin
+e75a323d36ae4bf8a169531009149d21f7b5f634a8da142fe468acf84bb5b203  tomato64-gl-mt6000-sysupgrade-squashfs.bin
